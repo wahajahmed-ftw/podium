@@ -1,0 +1,104 @@
+{
+  "thresholdsVersion": 2,
+  "durationMs": 60000,
+  "fillers": {
+    "count": 6,
+    "perMin": 6,
+    "band": "flag",
+    "hits": [
+      {
+        "wordId": 2,
+        "kind": "filler"
+      },
+      {
+        "wordId": 11,
+        "kind": "repetition"
+      },
+      {
+        "wordId": 18,
+        "kind": "filler"
+      },
+      {
+        "wordId": 24,
+        "kind": "repetition"
+      },
+      {
+        "wordId": 28,
+        "kind": "filler"
+      },
+      {
+        "wordId": 41,
+        "kind": "filler"
+      }
+    ]
+  },
+  "pace": {
+    "wpm": 90.66487575554063,
+    "band": "ok",
+    "speakingMs": 29780,
+    "series": [
+      96,
+      84,
+      0,
+      0
+    ],
+    "slowStart": false,
+    "firstWordMs": 400
+  },
+  "pauses": {
+    "noiseFloor": 0.0035,
+    "quietBelow": 0.02,
+    "pauses": [
+      {
+        "afterWordId": 9,
+        "startMs": 5000,
+        "endMs": 5620,
+        "kind": "natural"
+      },
+      {
+        "afterWordId": 22,
+        "startMs": 11520,
+        "endMs": 12140,
+        "kind": "natural"
+      },
+      {
+        "afterWordId": 27,
+        "startMs": 14120,
+        "endMs": 15320,
+        "kind": "hesitation"
+      },
+      {
+        "afterWordId": 40,
+        "startMs": 22720,
+        "endMs": 23340,
+        "kind": "natural"
+      },
+      {
+        "afterWordId": 46,
+        "startMs": 26180,
+        "endMs": 28580,
+        "kind": "long-pause"
+      }
+    ],
+    "longCount": 1,
+    "clusters": [
+      {
+        "startMs": 12480,
+        "endMs": 15580,
+        "events": 3
+      }
+    ]
+  },
+  "pitch": {
+    "sdSt": 1.887127829844619,
+    "band": "flat",
+    "flatStretches": [
+      {
+        "startMs": 19080,
+        "endMs": 26180
+      }
+    ]
+  },
+  "face": null,
+  "unavailable": {}
+}

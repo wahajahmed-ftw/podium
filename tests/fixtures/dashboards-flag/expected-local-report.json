@@ -1,0 +1,63 @@
+{
+  "strength": {
+    "key": "quick_start",
+    "title": "A quick start",
+    "detail": "You were speaking within 3 seconds:",
+    "evidence": [
+      {
+        "startWordId": 0,
+        "endWordId": 9
+      }
+    ]
+  },
+  "fixes": [
+    {
+      "key": "hesitation",
+      "title": "Hesitation mid-sentence",
+      "detail": "You stalled mid-sentence once: pauses, fillers or repeated words close together.",
+      "evidence": [
+        {
+          "startWordId": 23,
+          "endWordId": 28
+        }
+      ],
+      "tryThis": "Pause silently instead of saying \"um\". A one-second silence sounds deliberate."
+    },
+    {
+      "key": "fillers",
+      "title": "Too many fillers",
+      "detail": "6.0 um/uh and repeated words a minute; over 4 is a lot.",
+      "evidence": [
+        {
+          "startWordId": 0,
+          "endWordId": 4
+        },
+        {
+          "startWordId": 9,
+          "endWordId": 13
+        },
+        {
+          "startWordId": 16,
+          "endWordId": 20
+        }
+      ],
+      "tryThis": "When you feel an \"um\" coming, close your mouth and pause instead."
+    },
+    {
+      "key": "monotone",
+      "title": "Flat voice",
+      "detail": "Your pitch barely moved for 5 seconds or more, once.",
+      "evidence": [
+        {
+          "startWordId": 33,
+          "endWordId": 46
+        }
+      ],
+      "tryThis": "Lift your voice on the key word of each point, like you're underlining it."
+    }
+  ],
+  "nextFocus": {
+    "key": "hesitation",
+    "drill": "Finish each sentence before you pause."
+  }
+}

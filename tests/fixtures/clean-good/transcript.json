@@ -1,0 +1,178 @@
+{
+ "words": [
+  {
+   "id": 0,
+   "text": "Good",
+   "startMs": 400,
+   "endMs": 740
+  },
+  {
+   "id": 1,
+   "text": "meetings",
+   "startMs": 860,
+   "endMs": 1360
+  },
+  {
+   "id": 2,
+   "text": "end",
+   "startMs": 1480,
+   "endMs": 1780
+  },
+  {
+   "id": 3,
+   "text": "with",
+   "startMs": 1900,
+   "endMs": 2240
+  },
+  {
+   "id": 4,
+   "text": "a",
+   "startMs": 2360,
+   "endMs": 2580
+  },
+  {
+   "id": 5,
+   "text": "decision.",
+   "startMs": 2700,
+   "endMs": 3200
+  },
+  {
+   "id": 6,
+   "text": "Write",
+   "startMs": 3820,
+   "endMs": 4200
+  },
+  {
+   "id": 7,
+   "text": "it",
+   "startMs": 4320,
+   "endMs": 4580
+  },
+  {
+   "id": 8,
+   "text": "down",
+   "startMs": 4700,
+   "endMs": 5040
+  },
+  {
+   "id": 9,
+   "text": "before",
+   "startMs": 5160,
+   "endMs": 5580
+  },
+  {
+   "id": 10,
+   "text": "anyone",
+   "startMs": 5700,
+   "endMs": 6120
+  },
+  {
+   "id": 11,
+   "text": "leaves.",
+   "startMs": 6240,
+   "endMs": 6660
+  },
+  {
+   "id": 12,
+   "text": "If",
+   "startMs": 7280,
+   "endMs": 7540
+  },
+  {
+   "id": 13,
+   "text": "there",
+   "startMs": 7660,
+   "endMs": 8040
+  },
+  {
+   "id": 14,
+   "text": "is",
+   "startMs": 8160,
+   "endMs": 8420
+  },
+  {
+   "id": 15,
+   "text": "no",
+   "startMs": 8540,
+   "endMs": 8800
+  },
+  {
+   "id": 16,
+   "text": "decision,",
+   "startMs": 8920,
+   "endMs": 9420
+  },
+  {
+   "id": 17,
+   "text": "the",
+   "startMs": 9540,
+   "endMs": 9840
+  },
+  {
+   "id": 18,
+   "text": "meeting",
+   "startMs": 9960,
+   "endMs": 10420
+  },
+  {
+   "id": 19,
+   "text": "was",
+   "startMs": 10540,
+   "endMs": 10840
+  },
+  {
+   "id": 20,
+   "text": "a",
+   "startMs": 10960,
+   "endMs": 11180
+  },
+  {
+   "id": 21,
+   "text": "status",
+   "startMs": 11300,
+   "endMs": 11720
+  },
+  {
+   "id": 22,
+   "text": "update",
+   "startMs": 11840,
+   "endMs": 12260
+  },
+  {
+   "id": 23,
+   "text": "and",
+   "startMs": 12380,
+   "endMs": 12680
+  },
+  {
+   "id": 24,
+   "text": "could",
+   "startMs": 12800,
+   "endMs": 13180
+  },
+  {
+   "id": 25,
+   "text": "have",
+   "startMs": 13300,
+   "endMs": 13640
+  },
+  {
+   "id": 26,
+   "text": "been",
+   "startMs": 13760,
+   "endMs": 14100
+  },
+  {
+   "id": 27,
+   "text": "an",
+   "startMs": 14220,
+   "endMs": 14480
+  },
+  {
+   "id": 28,
+   "text": "email.",
+   "startMs": 14600,
+   "endMs": 14980
+  }
+ ]
+}

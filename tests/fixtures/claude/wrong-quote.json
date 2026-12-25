@@ -1,0 +1,112 @@
+{
+ "stdout": {
+  "type": "result",
+  "subtype": "success",
+  "is_error": false,
+  "duration_ms": 14210,
+  "num_turns": 1,
+  "result": "",
+  "session_id": "00000000-0000-4000-8000-000000000000",
+  "total_cost_usd": 0.0412,
+  "usage": {
+   "input_tokens": 3120,
+   "output_tokens": 980,
+   "cache_read_input_tokens": 0,
+   "cache_creation_input_tokens": 0
+  },
+  "structured_output": {
+   "summary": "You opened with a clear claim and closed on your point. Hesitations in the middle blurred the argument.",
+   "strength": {
+    "title": "A clear opening claim",
+    "detail": "Your first sentence states the whole argument.",
+    "evidence": [
+     {
+      "startWordId": 9,
+      "endWordId": 0
+     }
+    ]
+   },
+   "fixes": [
+    {
+     "key": "hesitation",
+     "title": "Stalling before the main point",
+     "detail": "You restarted with \"I I\" and an um right where your key idea begins.",
+     "evidence": [
+      {
+       "startWordId": 23,
+       "endWordId": 999
+      }
+     ],
+     "tryThis": "Say \"Start from the decision\" first, then explain why."
+    },
+    {
+     "key": "weak_close",
+     "title": "A close that announces instead of lands",
+     "detail": "\"That is my point\" tells us you finished rather than leaving the idea with us.",
+     "evidence": [
+      {
+       "startWordId": 47,
+       "endWordId": 50
+      }
+     ],
+     "tryThis": "End on the idea itself, then stop."
+    }
+   ],
+   "contextFillerIds": [
+    0,
+    3
+   ],
+   "vocabulary": [
+    {
+     "range": {
+      "startWordId": 42,
+      "endWordId": 46
+     },
+     "original": "umbrella metrics are terrible",
+     "better": [
+      "catch-all metrics hide the most",
+      "blended scores mislead most"
+     ],
+     "why": "\"The worst\" is a verdict without a reason."
+    }
+   ],
+   "rewrite": {
+    "range": {
+     "startWordId": 47,
+     "endWordId": 50
+    },
+    "original": "That is my point.",
+    "rewritten": "So start from the decision, not the dashboard."
+   },
+   "structure": {
+    "opening": "strong",
+    "body": "ok",
+    "close": "weak",
+    "note": "The point is clear; the close restates nothing."
+   },
+   "checkThis": null,
+   "nextFocus": {
+    "key": "hesitation",
+    "drill": "Say your main sentence once silently, then out loud with no restart."
+   },
+   "ratings": {
+    "vocabulary": {
+     "score": 4,
+     "why": "Leans on vague verdicts like \"the worst\" where a reason would land harder."
+    },
+    "content": {
+     "score": 6,
+     "why": "One clear claim about dashboards, supported by a single example."
+    },
+    "focus": {
+     "score": 8,
+     "why": "Stays on why dashboards mislead from the first line to the last."
+    },
+    "structure": {
+     "score": 5,
+     "why": "A clear opening claim, but the close announces the end instead of landing the point."
+    }
+   }
+  }
+ }
+}

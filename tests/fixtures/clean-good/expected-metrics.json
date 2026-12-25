@@ -1,0 +1,94 @@
+{
+  "thresholdsVersion": 2,
+  "durationMs": 30000,
+  "fillers": {
+    "count": 0,
+    "perMin": 0,
+    "band": "good",
+    "hits": []
+  },
+  "pace": {
+    "wpm": 119.34156378600824,
+    "band": "ok",
+    "speakingMs": 14580,
+    "series": [
+      116,
+      0
+    ],
+    "slowStart": false,
+    "firstWordMs": 400
+  },
+  "pauses": {
+    "noiseFloor": 0.0035,
+    "quietBelow": 0.02,
+    "pauses": [
+      {
+        "afterWordId": 5,
+        "startMs": 3200,
+        "endMs": 3820,
+        "kind": "natural"
+      },
+      {
+        "afterWordId": 11,
+        "startMs": 6660,
+        "endMs": 7280,
+        "kind": "natural"
+      }
+    ],
+    "longCount": 0,
+    "clusters": []
+  },
+  "pitch": {
+    "sdSt": 2.1818881414026765,
+    "band": "varied",
+    "flatStretches": []
+  },
+  "face": {
+    "delegate": "GPU",
+    "calibrated": true,
+    "fps": 15,
+    "faceLost": [
+      {
+        "startMs": 16000,
+        "endMs": 17533
+      }
+    ],
+    "smiles": [
+      {
+        "startMs": 533,
+        "endMs": 1400
+      }
+    ],
+    "headTilts": [
+      {
+        "startMs": 20000,
+        "endMs": 24000
+      }
+    ],
+    "headMovement": {
+      "sdDeg": 3.27,
+      "band": "natural"
+    },
+    "expressiveness": {
+      "sd": 0.11,
+      "band": "natural"
+    },
+    "framing": "low",
+    "eyeContactPct": 45,
+    "eyeContactBand": "flag",
+    "lookAways": [
+      {
+        "startMs": 3000,
+        "endMs": 4200,
+        "duringPause": true
+      },
+      {
+        "startMs": 7533,
+        "endMs": 14533,
+        "duringPause": false
+      }
+    ],
+    "longestLookAwayMs": 7000
+  },
+  "unavailable": {}
+}

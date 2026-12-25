@@ -1,0 +1,100 @@
+# Tests and installers for Mac (Apple Silicon) and Windows x64. A v* tag also puts both installers in a DRAFT release,
+# which is published by hand. Unsigned on both ($0): see the README for the one-time warning.
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - uses: astral-sh/setup-uv@v10.4.0 # no major-only tag exists for setup-uv
+      - name: The tag matches package.json's version
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: bash
+        run: test "$GITHUB_REF_NAME" = "v$(node -p "require('./package.json').version")"
+      - run: npm ci
+      - run: npx vitest run
+      - name: Sidecar tests
+        working-directory: sidecar
+        run: uv run --frozen pytest -q
+      - run: npx tsc --noEmit -p .
+      - run: npm run lint
+      # better-sqlite3 ships N-API prebuilds for both platforms, so each runner packages its own native binary.
+      - run: npm run make
+      - uses: actions/upload-artifact@v7
+        if: startsWith(github.ref, 'refs/tags/v') # anyone signed in to GitHub can download these
+        with:
+          name: installer-${{ runner.os }}
+          path: |
+            out/make/**/*.dmg
+            out/make/**/*Setup.exe
+          if-no-files-found: error
+
+  # How fast a Windows PC without NVIDIA transcribes: this number decides whether Windows needs a smaller model.
+  # Run by hand (Actions → build → Run workflow): it downloads about 1.6 GB and is a one-off measurement.
+  windows-speed:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0 # no major-only tag exists for setup-uv
+      - name: Set up the sidecar with the processor build of PyTorch
+        run: uv sync --project sidecar --frozen --extra cpu
+      - name: Download the model
+        run: uv run --project sidecar --frozen --extra cpu python -m coach_sidecar.download
+      # Windows PowerShell 5.1: System.Speech is a .NET Framework assembly that PowerShell 7 can't load.
+      - name: Make about 60 s of speech with Windows' built-in voice
+        shell: powershell
+        run: |
+          Add-Type -AssemblyName System.Speech
+          # The Gettysburg Address (public domain), first two thirds.
+          $text = 'Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal. Now we are engaged in a great civil war, testing whether that nation, or any nation so conceived and so dedicated, can long endure. We are met on a great battle-field of that war. We have come to dedicate a portion of that field, as a final resting place for those who here gave their lives that that nation might live. It is altogether fitting and proper that we should do this. But, in a larger sense, we can not dedicate, we can not consecrate, we can not hallow this ground. The brave men, living and dead, who struggled here, have consecrated it, far above our poor power to add or detract. The world will little note, nor long remember what we say here, but it can never forget what they did here.'
+          $voice = New-Object System.Speech.Synthesis.SpeechSynthesizer
+          $voices = $voice.GetInstalledVoices() | Where-Object Enabled
+          if (-not $voices) { throw 'This runner has no Windows voice installed, so there is no speech to time.' }
+          Write-Output "Voice: $($voices[0].VoiceInfo.Name)"
+          $format = New-Object System.Speech.AudioFormat.SpeechAudioFormatInfo(16000, [System.Speech.AudioFormat.AudioBitsPerSample]::Sixteen, [System.Speech.AudioFormat.AudioChannel]::Mono)
+          $voice.SetOutputToWaveFile("$env:RUNNER_TEMP\speech.wav", $format)
+          $voice.Speak($text)
+          $voice.Dispose()
+      - name: Transcribe it on the processor and time it
+        run: uv run --project sidecar --frozen --extra cpu python scripts/speed-check.py "$env:RUNNER_TEMP\speech.wav"
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+          pattern: installer-*
+          merge-multiple: true
+      - name: Draft release with both installers
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mapfile -t files < <(find dist -name '*.dmg' -o -name '*Setup.exe')
+          gh release create "$GITHUB_REF_NAME" --draft --generate-notes --title "Podium $GITHUB_REF_NAME" "${files[@]}"

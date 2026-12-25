@@ -1,0 +1,16 @@
+{
+  "strength": null,
+  "fixes": [
+    {
+      "key": "too_short",
+      "title": "Too short to analyse",
+      "detail": "Speak for at least 15 seconds to get a report.",
+      "tryThis": "Keep talking until the ring turns amber, even if you repeat your point.",
+      "evidence": []
+    }
+  ],
+  "nextFocus": {
+    "key": "too_short",
+    "drill": "Speak for the full minute."
+  }
+}

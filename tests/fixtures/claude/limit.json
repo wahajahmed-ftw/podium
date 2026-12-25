@@ -1,0 +1,15 @@
+{
+ "stdout": {
+  "type": "result",
+  "subtype": "success",
+  "is_error": true,
+  "duration_ms": 412,
+  "result": "5-hour limit reached ∙ resets 3pm (Europe/London)",
+  "total_cost_usd": 0,
+  "usage": {
+   "input_tokens": 0,
+   "output_tokens": 0
+  }
+ },
+ "exitCode": 1
+}

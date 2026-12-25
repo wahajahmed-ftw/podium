@@ -1,0 +1,310 @@
+{
+ "words": [
+  {
+   "id": 0,
+   "text": "So",
+   "startMs": 400,
+   "endMs": 660
+  },
+  {
+   "id": 1,
+   "text": "dashboards",
+   "startMs": 780,
+   "endMs": 1360
+  },
+  {
+   "id": 2,
+   "text": "[um]",
+   "startMs": 1480,
+   "endMs": 1740
+  },
+  {
+   "id": 3,
+   "text": "hide",
+   "startMs": 1860,
+   "endMs": 2200
+  },
+  {
+   "id": 4,
+   "text": "the",
+   "startMs": 2320,
+   "endMs": 2620
+  },
+  {
+   "id": 5,
+   "text": "question",
+   "startMs": 2740,
+   "endMs": 3240
+  },
+  {
+   "id": 6,
+   "text": "you",
+   "startMs": 3360,
+   "endMs": 3660
+  },
+  {
+   "id": 7,
+   "text": "forgot",
+   "startMs": 3780,
+   "endMs": 4200
+  },
+  {
+   "id": 8,
+   "text": "to",
+   "startMs": 4320,
+   "endMs": 4580
+  },
+  {
+   "id": 9,
+   "text": "ask.",
+   "startMs": 4700,
+   "endMs": 5000
+  },
+  {
+   "id": 10,
+   "text": "The",
+   "startMs": 5620,
+   "endMs": 5920
+  },
+  {
+   "id": 11,
+   "text": "the",
+   "startMs": 6040,
+   "endMs": 6340
+  },
+  {
+   "id": 12,
+   "text": "team",
+   "startMs": 6460,
+   "endMs": 6800
+  },
+  {
+   "id": 13,
+   "text": "looks",
+   "startMs": 6920,
+   "endMs": 7300
+  },
+  {
+   "id": 14,
+   "text": "at",
+   "startMs": 7420,
+   "endMs": 7680
+  },
+  {
+   "id": 15,
+   "text": "a",
+   "startMs": 7800,
+   "endMs": 8020
+  },
+  {
+   "id": 16,
+   "text": "chart",
+   "startMs": 8140,
+   "endMs": 8520
+  },
+  {
+   "id": 17,
+   "text": "and",
+   "startMs": 8640,
+   "endMs": 8940
+  },
+  {
+   "id": 18,
+   "text": "[uh]",
+   "startMs": 9060,
+   "endMs": 9320
+  },
+  {
+   "id": 19,
+   "text": "assumes",
+   "startMs": 9440,
+   "endMs": 9900
+  },
+  {
+   "id": 20,
+   "text": "it",
+   "startMs": 10020,
+   "endMs": 10280
+  },
+  {
+   "id": 21,
+   "text": "answers",
+   "startMs": 10400,
+   "endMs": 10860
+  },
+  {
+   "id": 22,
+   "text": "something.",
+   "startMs": 10980,
+   "endMs": 11520
+  },
+  {
+   "id": 23,
+   "text": "I",
+   "startMs": 12140,
+   "endMs": 12360
+  },
+  {
+   "id": 24,
+   "text": "I",
+   "startMs": 12480,
+   "endMs": 12700
+  },
+  {
+   "id": 25,
+   "text": "think",
+   "startMs": 12820,
+   "endMs": 13200
+  },
+  {
+   "id": 26,
+   "text": "we",
+   "startMs": 13320,
+   "endMs": 13580
+  },
+  {
+   "id": 27,
+   "text": "should,",
+   "startMs": 13700,
+   "endMs": 14120
+  },
+  {
+   "id": 28,
+   "text": "[um]",
+   "startMs": 15320,
+   "endMs": 15580
+  },
+  {
+   "id": 29,
+   "text": "start",
+   "startMs": 15700,
+   "endMs": 16080
+  },
+  {
+   "id": 30,
+   "text": "from",
+   "startMs": 16200,
+   "endMs": 16540
+  },
+  {
+   "id": 31,
+   "text": "the",
+   "startMs": 16660,
+   "endMs": 16960
+  },
+  {
+   "id": 32,
+   "text": "decision.",
+   "startMs": 17080,
+   "endMs": 17580
+  },
+  {
+   "id": 33,
+   "text": "Then",
+   "startMs": 19080,
+   "endMs": 19420
+  },
+  {
+   "id": 34,
+   "text": "pick",
+   "startMs": 19540,
+   "endMs": 19880
+  },
+  {
+   "id": 35,
+   "text": "the",
+   "startMs": 20000,
+   "endMs": 20300
+  },
+  {
+   "id": 36,
+   "text": "number",
+   "startMs": 20420,
+   "endMs": 20840
+  },
+  {
+   "id": 37,
+   "text": "that",
+   "startMs": 20960,
+   "endMs": 21300
+  },
+  {
+   "id": 38,
+   "text": "would",
+   "startMs": 21420,
+   "endMs": 21800
+  },
+  {
+   "id": 39,
+   "text": "change",
+   "startMs": 21920,
+   "endMs": 22340
+  },
+  {
+   "id": 40,
+   "text": "it.",
+   "startMs": 22460,
+   "endMs": 22720
+  },
+  {
+   "id": 41,
+   "text": "Hmm,",
+   "startMs": 23340,
+   "endMs": 23640
+  },
+  {
+   "id": 42,
+   "text": "umbrella",
+   "startMs": 23760,
+   "endMs": 24260
+  },
+  {
+   "id": 43,
+   "text": "metrics",
+   "startMs": 24380,
+   "endMs": 24840
+  },
+  {
+   "id": 44,
+   "text": "are",
+   "startMs": 24960,
+   "endMs": 25260
+  },
+  {
+   "id": 45,
+   "text": "the",
+   "startMs": 25380,
+   "endMs": 25680
+  },
+  {
+   "id": 46,
+   "text": "worst.",
+   "startMs": 25800,
+   "endMs": 26180
+  },
+  {
+   "id": 47,
+   "text": "That",
+   "startMs": 28580,
+   "endMs": 28920
+  },
+  {
+   "id": 48,
+   "text": "is",
+   "startMs": 29040,
+   "endMs": 29300
+  },
+  {
+   "id": 49,
+   "text": "my",
+   "startMs": 29420,
+   "endMs": 29680
+  },
+  {
+   "id": 50,
+   "text": "point.",
+   "startMs": 29800,
+   "endMs": 30180
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+node_modules/
+out/
+.vite/
+dist/
+.DS_Store
+*.log
+tests/private/
+.venv/
+__pycache__/
+src/renderer/public/mediapipe/
+sidecar/models/
+.superpowers/
+playwright-report/
+test-results/
+build/bin/

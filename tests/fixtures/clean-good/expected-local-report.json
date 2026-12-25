@@ -1,0 +1,38 @@
+{
+  "strength": {
+    "key": "quick_start",
+    "title": "A quick start",
+    "detail": "You were speaking within 3 seconds:",
+    "evidence": [
+      {
+        "startWordId": 0,
+        "endWordId": 5
+      }
+    ]
+  },
+  "fixes": [
+    {
+      "key": "eye_contact",
+      "title": "Looking away",
+      "detail": "You faced the camera 45% of the time you spoke; 70% or more is good. You looked away during:",
+      "evidence": [
+        {
+          "startWordId": 12,
+          "endWordId": 27
+        }
+      ],
+      "tryThis": "Glance down to think if you need to, then find the lens again before you speak."
+    },
+    {
+      "key": "framing",
+      "title": "Framing",
+      "detail": "Your face sat lower in the frame than when you calibrated.",
+      "tryThis": "Sit up tall, or raise the screen so the lens is at eye level.",
+      "evidence": []
+    }
+  ],
+  "nextFocus": {
+    "key": "eye_contact",
+    "drill": "Say each new point to the lens."
+  }
+}
