@@ -25,7 +25,7 @@ describe('sidecarPaths and uvEnv', () => {
 
 describe('bundledUv', () => {
   it('packaged: the uv shipped in Resources/bin, uv.exe on Windows', () => {
-    expect(bundledUv({ packaged: true, resourcesPath: '/Applications/Podium.app/Contents/Resources' }, 'darwin')).toBe('/Applications/Podium.app/Contents/Resources/bin/uv');
+    expect(bundledUv({ packaged: true, resourcesPath: '/P/resources' }, 'darwin')).toBe(path.join('/P/resources', 'bin', 'uv'));
     expect(bundledUv({ packaged: true, resourcesPath: '/P/resources' }, 'win32')).toBe(path.join('/P/resources', 'bin', 'uv.exe'));
   });
   it('dev: none, so the one on PATH is used', () => {
